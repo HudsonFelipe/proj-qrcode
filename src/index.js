@@ -1,0 +1,1 @@
+console.log('vamos criar um QR Code');
